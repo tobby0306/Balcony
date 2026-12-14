@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" width="1200" height="820">
+  <title>三樓陽台現況平面配置圖</title>
+  <defs>
+    <pattern id="wallHatch" width="8" height="8" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#475569" stroke-width="1.2"/>
+    </pattern>
+    <pattern id="tileGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <rect width="30" height="30" fill="#faf8f5" stroke="#e5e0d8" stroke-width="0.8"/>
+    </pattern>
+    <pattern id="skylightHatch" width="14" height="14" patternTransform="rotate(-45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="14" stroke="#38bdf8" stroke-width="0.9" stroke-opacity="0.35"/>
+    </pattern>
+    <marker id="arrowEnd" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M1,1 L7,4 L1,7 Z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrowBlue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M1,1 L7,4 L1,7 Z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: 'Microsoft JhengHei', 'Noto Sans TC', 'PingFang TC', sans-serif; fill: #0f172a; }
+    .mono { font-family: 'Consolas', 'Segoe UI', monospace; }
+    .dim-text { font-size: 14px; font-weight: 700; fill: #0f172a; }
+    .dim-sub { font-size: 11px; fill: #475569; }
+    .label { font-size: 13px; font-weight: 600; fill: #1e293b; }
+    .small { font-size: 11px; fill: #475569; }
+    .callout { font-size: 12px; font-weight: 600; fill: #0f172a; }
+    .warn { font-size: 12px; font-weight: 700; fill: #dc2626; }
+    .title-main { font-size: 20px; font-weight: 800; fill: #0f172a; }
+    .title-sub { font-size: 12px; fill: #475569; }
+  </style>
+  <rect x="0" y="0" width="1200" height="820" fill="#ffffff"/>
+
+<rect x="18" y="18" width="1164" height="784" fill="none" stroke="#1e293b" stroke-width="2"/>
+<rect x="23" y="23" width="1154" height="774" fill="none" stroke="#94a3b8" stroke-width="0.8"/>
+<text x="42" y="56" class="title-main">三樓陽台現況平面配置圖 (EXISTING FLOOR PLAN)</text>
+<text x="42" y="76" class="title-sub">比例尺 Scale 1:25 (參考比例) ｜ 單位：cm ｜ 面向陽台外景（上＝外牆／下＝室內落地窗）</text>
+<line x1="23" y1="90" x2="1177" y2="90" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="180" y="170" width="762.0" height="454.0" fill="#c88a78" fill-opacity="0.35"/>
+<rect x="202.0" y="192.0" width="718.0" height="410.0" fill="url(#tileGrid)" stroke="#b87866" stroke-width="1"/>
+<rect x="180" y="170" width="762.0" height="220.0" fill="url(#skylightHatch)" stroke="#0284c7" stroke-width="1.2" stroke-dasharray="8,4"/>
+<line x1="370.5" y1="170" x2="370.5" y2="390.0" stroke="#0284c7" stroke-width="1" stroke-dasharray="5,4" stroke-opacity="0.6"/>
+<line x1="561.0" y1="170" x2="561.0" y2="390.0" stroke="#0284c7" stroke-width="1" stroke-dasharray="5,4" stroke-opacity="0.6"/>
+<line x1="751.5" y1="170" x2="751.5" y2="390.0" stroke="#0284c7" stroke-width="1" stroke-dasharray="5,4" stroke-opacity="0.6"/>
+<text x="561.0" y="220" text-anchor="middle" class="small" style="fill:#0369a1; font-weight:700;">上方採光罩投影區（深色金屬骨架＋半透明板，約 4 格）</text>
+<rect x="180" y="390.0" width="762.0" height="68.0" fill="#cbd5e1" fill-opacity="0.28" stroke="#475569" stroke-width="1.6" stroke-dasharray="10,5"/>
+<text x="576.24" y="429.0" text-anchor="middle" class="label" style="fill:#334155;">上方混凝土大樑投影線（由左至右貫穿）</text>
+<text x="561.0" y="520.0" text-anchor="middle" class="small" style="fill:#64748b;">上方平頂混凝土天花板區</text>
+<circle cx="802.0" cy="553.0" r="14" fill="none" stroke="#eab308" stroke-width="1.6" stroke-dasharray="3,2"/>
+<line x1="792.0" y1="543.0" x2="812.0" y2="563.0" stroke="#eab308" stroke-width="1.4"/>
+<line x1="812.0" y1="543.0" x2="792.0" y2="563.0" stroke="#eab308" stroke-width="1.4"/>
+<text x="802.0" y="581.0" text-anchor="middle" class="small" style="fill:#a16207;">吸頂燈</text>
+<rect x="162" y="152" width="18" height="490.0" fill="url(#wallHatch)" stroke="#0f172a" stroke-width="2"/>
+<rect x="942.0" y="152" width="18" height="490.0" fill="url(#wallHatch)" stroke="#0f172a" stroke-width="2"/>
+<rect x="180" y="380.0" width="48.0" height="112.0" fill="url(#wallHatch)" stroke="#0f172a" stroke-width="2"/>
+<text x="204.0" y="440.0" text-anchor="middle" class="small" style="font-weight:700; fill:#0f172a;">凸柱</text>
+<rect x="180" y="152" width="104.0" height="18" fill="url(#wallHatch)" stroke="#0f172a" stroke-width="2"/>
+<rect x="866.0" y="152" width="76.0" height="18" fill="url(#wallHatch)" stroke="#0f172a" stroke-width="2"/>
+<rect x="284.0" y="152" width="582.0" height="18" fill="#e0f2fe" stroke="#0f172a" stroke-width="1.8"/>
+<line x1="284.0" y1="161.0" x2="866.0" y2="161.0" stroke="#0284c7" stroke-width="2.5"/>
+<circle cx="284.0" cy="161.0" r="4.5" fill="#334155"/>
+<circle cx="478.0" cy="161.0" r="4.5" fill="#334155"/>
+<circle cx="672.0" cy="161.0" r="4.5" fill="#334155"/>
+<circle cx="866.0" cy="161.0" r="4.5" fill="#334155"/>
+<text x="575.0" y="144" text-anchor="middle" class="label" style="fill:#0369a1;">正面開口：水泥矮牆＋玻璃欄杆 (H=109cm) ＋ 上方橫桿 (H=213cm)</text>
+<rect x="180" y="624.0" width="80.0" height="18" fill="url(#wallHatch)" stroke="#0f172a" stroke-width="2"/>
+<rect x="852.0" y="624.0" width="90.0" height="18" fill="url(#wallHatch)" stroke="#0f172a" stroke-width="2"/>
+<rect x="260.0" y="624.0" width="592.0" height="18" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.8"/>
+<rect x="260.0" y="627.0" width="148.0" height="5" fill="#334155"/>
+<rect x="404.0" y="634.0" width="152.0" height="5" fill="#0f172a"/>
+<rect x="556.0" y="634.0" width="152.0" height="5" fill="#0f172a"/>
+<rect x="704.0" y="627.0" width="148.0" height="5" fill="#334155"/>
+<text x="556.0" y="664.0" text-anchor="middle" class="label">四扇深色鋁框玻璃落地拉門（通往室內房間／更衣區）</text>
+<circle cx="288.0" cy="441.6" r="54.0" fill="#e2e8f0" stroke="#0f172a" stroke-width="2"/>
+<circle cx="288.0" cy="441.6" r="46.0" fill="none" stroke="#64748b" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="288.0" y="438.6" text-anchor="middle" class="callout">電熱水器</text>
+<text x="288.0" y="454.6" text-anchor="middle" class="small">(立式圓筒)</text>
+<rect x="184" y="527.0" width="12" height="22" fill="#ef4444" stroke="#7f1d1d" stroke-width="1.2"/>
+<line x1="196" y1="538.0" x2="242.0" y2="469.6" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="3,2"/>
+<text x="202" y="542.0" class="small" style="fill:#b91c1c; font-weight:700;">電熱水器電源／斷路器</text>
+<circle cx="206" cy="618.0" r="7" fill="#3b82f6" stroke="#1e3a8a" stroke-width="1.4"/>
+<text x="218" y="602.0" class="small" style="fill:#1d4ed8; font-weight:700;">水龍頭(左)＋開關</text>
+<line x1="210" y1="613.0" x2="220" y2="605.0" stroke="#1d4ed8" stroke-width="1"/>
+<circle cx="200" cy="576.0" r="6" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+<line x1="196" y1="576.0" x2="204" y2="576.0" stroke="#0284c7" stroke-width="1"/>
+<line x1="200" y1="572.0" x2="200" y2="580.0" stroke="#0284c7" stroke-width="1"/>
+<text x="212" y="580.0" class="small" style="fill:#0369a1;">排水／管口</text>
+<circle cx="198" cy="188" r="6" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+<line x1="194" y1="188" x2="202" y2="188" stroke="#0284c7" stroke-width="1"/>
+<line x1="198" y1="184" x2="198" y2="192" stroke="#0284c7" stroke-width="1"/>
+<text x="210" y="192" class="small" style="fill:#0369a1;">落水頭?</text>
+<rect x="914.0" y="496.0" width="24" height="96.0" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<line x1="914.0" y1="515.2" x2="938.0" y2="515.2" stroke="#dc2626" stroke-width="1.4"/>
+<line x1="914.0" y1="534.4" x2="938.0" y2="534.4" stroke="#dc2626" stroke-width="1.4"/>
+<line x1="914.0" y1="553.6" x2="938.0" y2="553.6" stroke="#dc2626" stroke-width="1.4"/>
+<line x1="914.0" y1="572.8" x2="938.0" y2="572.8" stroke="#dc2626" stroke-width="1.4"/>
+<rect x="858.0" y="484.0" width="84" height="120.0" fill="none" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4,3"/>
+<text x="850.0" y="540.0" text-anchor="end" class="warn">不鏽鋼逃生梯</text>
+<text x="850.0" y="557.0" text-anchor="end" class="small" style="fill:#dc2626;">⚠️ 禁封死／保留動線</text>
+<circle cx="916.0" cy="618.0" r="7" fill="#3b82f6" stroke="#1e3a8a" stroke-width="1.4"/>
+<text x="904.0" y="604.0" text-anchor="end" class="small" style="fill:#1d4ed8; font-weight:700;">水龍頭(右)</text>
+<circle cx="928.0" cy="184" r="9" fill="#334155" stroke="#0f172a" stroke-width="1.5"/>
+<circle cx="928.0" cy="184" r="4" fill="#94a3b8"/>
+<text x="912.0" y="188" text-anchor="end" class="small" style="font-weight:700;">垂直雨水落水管</text>
+<text x="258" y="222" class="small" style="fill:#475569;">左前凹槽區</text>
+<text x="258" y="556.0" class="small" style="fill:#475569;">左後凹槽區</text>
+<line x1="180" y1="152" x2="180" y2="112" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="942.0" y1="152" x2="942.0" y2="112" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="180" y1="118" x2="942.0" y2="118" stroke="#0f172a" stroke-width="1.4"/>
+  <line x1="175" y1="123" x2="185" y2="113" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="180" y1="111" x2="180" y2="125" stroke="#0f172a" stroke-width="1"/>
+  <line x1="937.0" y1="123" x2="947.0" y2="113" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="942.0" y1="111" x2="942.0" y2="125" stroke="#0f172a" stroke-width="1"/>
+  <rect x="493.0" y="106" width="136" height="22" rx="3" fill="#ffffff"/>
+  <text x="561.0" y="122" text-anchor="middle" class="dim-text" style="fill:#0f172a">381 cm (3.81 m)</text>
+  <text x="561.0" y="138" text-anchor="middle" class="dim-sub">AR 實測總長</text>
+<line x1="960.0" y1="170" x2="996.0" y2="170" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="960.0" y1="624.0" x2="996.0" y2="624.0" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="990.0" y1="170" x2="990.0" y2="624.0" stroke="#0f172a" stroke-width="1.4"/>
+  <line x1="985.0" y1="175" x2="995.0" y2="165" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="983.0" y1="170" x2="997.0" y2="170" stroke="#0f172a" stroke-width="1"/>
+  <line x1="985.0" y1="629.0" x2="995.0" y2="619.0" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="983.0" y1="624.0" x2="997.0" y2="624.0" stroke="#0f172a" stroke-width="1"/>
+  <text x="1002.0" y="401.0" text-anchor="start" class="dim-text" style="fill:#0f172a">227 cm</text>
+  <text x="1002.0" y="417.0" text-anchor="start" class="dim-sub">(2.27 m 實測深度)</text>
+<rect x="481.24" y="472.88" width="190" height="48" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="576.24" y="492.88" text-anchor="middle" class="label">實測地坪約 8.65 m²</text>
+<text x="576.24" y="511.88" text-anchor="middle" class="small" style="font-weight:700; fill:#0369a1;">約 2.62 坪（未扣左側凸柱）</text>
+<line x1="23" y1="690" x2="1177" y2="690" stroke="#1e293b" stroke-width="1.5"/>
+<text x="42" y="714" class="label">圖例說明 (LEGEND)</text>
+<rect x="42" y="720" width="18" height="12" fill="url(#wallHatch)" stroke="#0f172a" stroke-width="1.2"/>
+<text x="68" y="730" class="small">既有 RC 結構牆／凸柱</text>
+<rect x="42" y="744" width="18" height="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.2" stroke-dasharray="4,2"/>
+<text x="68" y="754" class="small">上方大樑／採光罩投影線</text>
+<circle cx="249" cy="726" r="6" fill="#3b82f6" stroke="#1e3a8a" stroke-width="1.2"/>
+<text x="266" y="730" class="small">既有給水（水龍頭 × 2）</text>
+<rect x="242" y="744" width="14" height="12" fill="#ef4444" stroke="#7f1d1d" stroke-width="1.2"/>
+<text x="266" y="754" class="small">電力開關／熱水器斷路器</text>
+<circle cx="459" cy="726" r="6" fill="#334155" stroke="#0f172a" stroke-width="1.2"/>
+<text x="476" y="730" class="small">落水管／地坪排水孔</text>
+<rect x="450" y="744" width="18" height="12" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+<text x="476" y="754" class="small">消防逃生梯（禁止封阻）</text>
+<line x1="690" y1="690" x2="690" y2="797" stroke="#1e293b" stroke-width="1.2"/>
+<text x="708" y="714" class="label">專案名稱：三樓陽台布置改造案</text>
+<text x="708" y="734" class="small">圖號：A-01 現況平面配置圖 ｜ 單位：cm ｜ 製圖日期：2026-12-14</text>
+<text x="708" y="754" class="small" style="fill:#b91c1c;">備註：尺寸為手機 AR 測距初估（±2~5cm），細部柱寬、樑高與門窗淨寬</text>
+<text x="708" y="772" class="small" style="fill:#b91c1c;">請施工廠商於正式報價與下料前，至現場雷射複丈為準。</text>
+</svg>

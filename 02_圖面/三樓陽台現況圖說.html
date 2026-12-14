@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>三樓陽台現況圖說｜裝潢與設計評估資料</title>
+  <style>
+    :root {
+      --ink: #0f172a;
+      --muted: #475569;
+      --line: #cbd5e1;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --accent: #0369a1;
+      --warn: #b91c1c;
+      --warn-bg: #fef2f2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Microsoft JhengHei', 'Noto Sans TC', 'PingFang TC', sans-serif;
+      line-height: 1.55;
+    }
+    .toolbar {
+      max-width: 1200px;
+      margin: 0 auto 16px auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      background: #0f172a;
+      color: #fff;
+      padding: 12px 20px;
+      border-radius: 10px;
+    }
+    .toolbar button {
+      background: #38bdf8;
+      color: #0f172a;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .toolbar button:hover { background: #7dd3fc; }
+    .sheet {
+      max-width: 1200px;
+      margin: 0 auto 24px auto;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 24px 28px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+      page-break-after: always;
+    }
+    .sheet:last-child { page-break-after: auto; }
+    .sheet-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 10px;
+      margin-bottom: 18px;
+    }
+    .sheet-header h1 {
+      margin: 0;
+      font-size: 22px;
+      letter-spacing: 0.5px;
+    }
+    .sheet-header .meta {
+      text-align: right;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .drawing-box {
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      background: #fff;
+      padding: 8px;
+      margin-bottom: 16px;
+      text-align: center;
+    }
+    .drawing-box img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 18px;
+      margin-top: 12px;
+    }
+    .panel {
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 14px 16px;
+      background: #f8fafc;
+    }
+    .panel h3 {
+      margin: 0 0 10px 0;
+      font-size: 15px;
+      color: var(--accent);
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 6px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      background: #fff;
+    }
+    th, td {
+      border: 1px solid var(--line);
+      padding: 6px 10px;
+      text-align: left;
+    }
+    th { background: #e2e8f0; font-weight: 700; }
+    .warn-box {
+      margin-top: 12px;
+      padding: 10px 14px;
+      border-left: 4px solid var(--warn);
+      background: var(--warn-bg);
+      color: var(--warn);
+      font-size: 13px;
+      border-radius: 4px;
+    }
+    .photo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .photo-card {
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      overflow: hidden;
+      background: #fff;
+    }
+    .photo-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+      background: #0f172a;
+    }
+    .photo-card .cap {
+      padding: 8px 10px;
+      font-size: 12px;
+      color: var(--ink);
+      border-top: 1px solid var(--line);
+    }
+    .photo-card .cap strong { color: var(--accent); }
+    ul { margin: 6px 0; padding-left: 20px; font-size: 13px; }
+    li { margin-bottom: 4px; }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .toolbar { display: none; }
+      .sheet {
+        box-shadow: none;
+        border: none;
+        margin: 0;
+        padding: 10mm;
+        max-width: none;
+      }
+      @page { size: A4 landscape; margin: 8mm; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <div><strong>三樓陽台現況圖說（裝潢／設計公司評估專用）</strong> — 按右側按鈕可直接另存 PDF 傳送給廠商</div>
+    <button onclick="window.print()">列印 / 另存 PDF</button>
+  </div>
+
+  <!-- PAGE 1: FLOOR PLAN + SPECS -->
+  <section class="sheet">
+    <div class="sheet-header">
+      <div>
+        <h1>圖號 A-01｜三樓陽台現況平面配置圖</h1>
+      </div>
+      <div class="meta">
+        專案：三樓陽台布置改造案<br />
+        實測面積：約 8.65 m²（約 2.62 坪）｜單位：cm｜日期：2026-12-14
+      </div>
+    </div>
+
+    <div class="drawing-box">
+      <img src="01_現況平面配置圖.svg" alt="三樓陽台現況平面配置圖" />
+    </div>
+
+    <div class="grid-2">
+      <div class="panel">
+        <h3>一、實測基本尺寸摘要（手機 AR 測距）</h3>
+        <table>
+          <thead>
+            <tr><th>項目</th><th>實測值</th><th>說明</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>陽台面寬（長）</td><td><strong>381 cm</strong></td><td>面對外牆總長（平行落地窗）</td></tr>
+            <tr><td>陽台深度（寬）</td><td><strong>227 cm</strong></td><td>右側靠逃生梯處深度</td></tr>
+            <tr><td>地坪面積（約）</td><td><strong>8.65 m²</strong></td><td>約 <strong>2.62 坪</strong>（未扣左側凸柱）</td></tr>
+            <tr><td>欄杆總高</td><td><strong>109 cm</strong></td><td>地面至玻璃欄杆頂端（含水泥矮牆）</td></tr>
+            <tr><td>欄杆至上方橫桿</td><td><strong>104 cm</strong></td><td>地面至橫桿總高 <strong>213 cm</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="panel">
+        <h3>二、現況設備與施工注意事項</h3>
+        <ul>
+          <li><strong>結構特徵</strong>：中央有一道混凝土大樑貫穿左右（與左側凸柱對齊）；外側為深色鋁框採光罩，內側為平頂天花板含吸頂燈。</li>
+          <li><strong>水電點位</strong>：落地窗左右兩側各 1 處水龍頭；左後角有開關，左側內凹牆面有電熱水器專用斷路器。</li>
+          <li><strong>立式電熱水器</strong>：位於左側凸柱前，如需美化建議做百葉包覆櫃並預留檢修與散熱空間。</li>
+          <li><strong>排水</strong>：右前角有垂直雨水落水管，左側地坪角落設有排水孔／管口。</li>
+        </ul>
+        <div class="warn-box">
+          ⚠️ <strong>重要提醒</strong>：右側靠室內角設有<strong>不鏽鋼逃生梯</strong>，設計規劃切勿封死或阻礙動線。本圖尺寸為手機 AR 初測（誤差 ±2–5 cm），正式施工與訂製前請務必現場雷射複丈。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 2: ELEVATION & SECTION -->
+  <section class="sheet">
+    <div class="sheet-header">
+      <div>
+        <h1>圖號 A-02｜正面外牆立面圖 &amp; 側向剖面示意圖</h1>
+      </div>
+      <div class="meta">
+        專案：三樓陽台布置改造案<br />
+        外牆高度實測：109 cm + 104 cm = 213 cm｜單位：cm
+      </div>
+    </div>
+
+    <div class="drawing-box">
+      <img src="02_外牆立面與剖面示意圖.svg" alt="正面外牆立面與側向剖面示意圖" />
+    </div>
+
+    <div class="panel">
+      <h3>待廠商現場複丈之細部項目（建議報價前確認）</h3>
+      <ul>
+        <li>天花板淨高、中央大樑底緣淨高、採光罩最高／最低點高度。</li>
+        <li>左側凸柱之寬度與凸出深度，以及前後兩處凹槽淨寬；電熱水器直徑與總高。</li>
+        <li>四扇落地拉門總寬／總高，以及正面外牆玻璃欄杆開口之淨寬（若擬加裝氣密窗、防雨捲簾或隱形鐵窗必量）。</li>
+        <li>地坪洩水坡度與排水孔位置確認（若擬鋪設南方松／塑木地板／人造草皮必查）。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PAGE 3: 3D ISOMETRIC DRAWINGS -->
+  <section class="sheet">
+    <div class="sheet-header">
+      <div>
+        <h1>圖號 A-03｜3D 等角立體圖 &amp; 空間白模參考</h1>
+      </div>
+      <div class="meta">
+        專案：三樓陽台布置改造案<br />
+        含等比例向量立體圖與空間白模示意圖
+      </div>
+    </div>
+
+    <div class="drawing-box">
+      <img src="03_3D等角立體圖.svg" alt="3D等角立體圖" />
+    </div>
+
+    <div class="drawing-box">
+      <img src="04_3D立體白模示意圖.png" alt="3D立體白模示意圖" style="max-height: 520px;" />
+      <div style="font-size:12px; color:#475569; margin-top:6px;">
+        ▲ 3D 建築白模空間示意圖（協助設計師與統包快速理解採光罩、中央大樑、左側凸柱與熱水器、右側逃生梯之立體關係）
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 4: SITE PHOTOS -->
+  <section class="sheet">
+    <div class="sheet-header">
+      <div>
+        <h1>附件｜現況照片彙整（共 7 張）</h1>
+      </div>
+      <div class="meta">
+        拍攝日期：2026-12-14｜檔案位置：01_現況照片/
+      </div>
+    </div>
+
+    <div class="photo-grid">
+      <div class="photo-card">
+        <img src="../01_現況照片/05_全景_右側往左拍_熱水器與柱子.jpg" alt="右側往左拍" />
+        <div class="cap"><strong>05 全景（右側往左）</strong>：左側凸柱、兩處凹槽、立式電熱水器、斷路器、左側水龍頭與開關</div>
+      </div>
+      <div class="photo-card">
+        <img src="../01_現況照片/06_全景_左側往右拍_採光罩與逃生梯.jpg" alt="左側往右拍" />
+        <div class="cap"><strong>06 全景（左側往右）</strong>：上方採光罩、中央大樑、右前角垂直落水管、右側逃生梯</div>
+      </div>
+      <div class="photo-card">
+        <img src="../01_現況照片/07_全景_左前方往回拍_落地窗與右側.jpg" alt="左前方往回拍" />
+        <div class="cap"><strong>07 全景（左前向內回拍）</strong>：四扇落地拉門全貌、逃生梯與右側水龍頭位置</div>
+      </div>
+      <div class="photo-card">
+        <img src="../01_現況照片/01_正面外牆_長度3.81m.jpg" alt="正面長度3.81m" />
+        <div class="cap"><strong>01 量測</strong>：正面外牆總長 3.81 m</div>
+      </div>
+      <div class="photo-card">
+        <img src="../01_現況照片/02_右側逃生梯_深度2.27m.jpg" alt="右側深度2.27m" />
+        <div class="cap"><strong>02 量測</strong>：右側深度 2.27 m（逃生梯與右側水龍頭）</div>
+      </div>
+      <div class="photo-card">
+        <img src="../01_現況照片/03_外牆高度_地面至玻璃欄杆頂1.09m.jpg" alt="欄杆高1.09m" />
+        <div class="cap"><strong>03 量測</strong>：地面至玻璃欄杆頂端高 1.09 m</div>
+      </div>
+      <div class="photo-card">
+        <img src="../01_現況照片/04_外牆高度_玻璃欄杆頂至上方橫桿1.04m.jpg" alt="欄杆至橫桿1.04m" />
+        <div class="cap"><strong>04 量測</strong>：玻璃欄杆頂至上方橫桿高 1.04 m</div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
